@@ -1,0 +1,76 @@
+.gitignore
+  h_155722241acfe6 1-8
+LICENSE
+  h_155722241acfe6 1-21
+README.md
+  h_155722241acfe6 1-215
+bin/wxpub.js
+  h_155722241acfe6 1-8
+fixtures/demo.html
+  h_155722241acfe6 1-46
+fixtures/generic.css
+  h_155722241acfe6 1-17
+fixtures/generic.html
+  h_155722241acfe6 1-22
+package-lock.json
+  h_155722241acfe6 1-337
+package.json
+  h_155722241acfe6 1-46
+src/chrome.js
+  h_155722241acfe6 1-66
+src/cli.js
+  h_155722241acfe6 1-295
+src/compare.js
+  h_155722241acfe6 1-64
+src/config.js
+  h_155722241acfe6 1-46
+src/convert.js
+  h_155722241acfe6 1-196
+src/doctor.js
+  h_155722241acfe6 1-53
+src/mp/browser.js
+  h_155722241acfe6 1-117
+src/mp/editor.js
+  h_155722241acfe6 1-271
+src/mp/run.js
+  h_155722241acfe6 1-290
+src/mp/webapi.js
+  h_155722241acfe6 1-141
+src/page/extract.js
+  h_155722241acfe6 1-549
+src/page/preview.js
+  h_155722241acfe6 1-121
+src/report.js
+  h_155722241acfe6 1-79
+src/server.js
+  h_155722241acfe6 1-44
+src/shot.js
+  h_155722241acfe6 1-27
+src/spec.js
+  h_155722241acfe6 1-113
+src/wechat/client.js
+  h_155722241acfe6 1-178
+src/wechat/push.js
+  h_155722241acfe6 1-177
+test/mock-editor.html
+  h_155722241acfe6 1-45
+test/mock-wechat.js
+  h_155722241acfe6 1-67
+test/mp-api-test.js
+  h_155722241acfe6 1-104
+test/mp-test.js
+  h_155722241acfe6 1-54
+test/run.js
+  h_155722241acfe6 1-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "077afa9eeb1bb8f0165f018ab0022ee2a722546b",
+  "prompts": {},
+  "humans": {
+    "h_155722241acfe6": {
+      "author": "orxvan <orxvan@qq.com>"
+    }
+  }
+}
