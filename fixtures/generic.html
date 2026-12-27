@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>一篇结构比较杂的文章 · 测试</title>
+<link rel="stylesheet" href="generic.css">
+<style> .extra { text-shadow:0 1px 0 #fff; } </style>
+</head><body>
+<div class="wrap">
+  <h1>把一篇普通网页塞进公众号</h1>
+  <p class="lead">第一段有 ::before 伪元素，前面应该多一个蓝色的 › 符号。</p>
+  <p>正文里有<span class="tag">行内标签</span>和<a href="https://example.com/x">外链</a>，还有 <strong>加粗</strong> 与 <em>斜体</em>。</p>
+  <div class="card"><div class="k">左侧 key</div><div>右侧 value，用 flex 排的</div></div>
+  <h2>列表与表格</h2>
+  <ul><li>第一条</li><li>第二条</li></ul>
+  <table><thead><tr><th>列 A</th><th>列 B</th></tr></thead>
+    <tbody><tr><td>1</td><td>2</td></tr><tr><td>3</td><td>4</td></tr></tbody></table>
+  <blockquote>引用块，左边一条蓝色竖线。</blockquote>
+  <h2>该被丢掉的东西</h2>
+  <svg width="80" height="40"><rect width="80" height="40" fill="#0055aa"/></svg>
+  <iframe src="https://example.com"></iframe>
+  <script>console.log('should be gone')</script>
+  <img src="images/01.jpg" alt="本地图片">
+</div>
+</body></html>

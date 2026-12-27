@@ -1,0 +1,46 @@
+{
+  "name": "wxpub",
+  "version": "0.1.0",
+  "description": "本地 HTML 一键转成公众号排版（内联样式 + 图床上传），个人号也能自动建草稿",
+  "type": "module",
+  "bin": {
+    "wxpub": "./bin/wxpub.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node test/run.js && node test/mp-test.js && node test/mp-api-test.js",
+    "mock": "node test/mock-wechat.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.3.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "wechat",
+    "公众号",
+    "mp.weixin.qq.com",
+    "html",
+    "draft",
+    "publish",
+    "playwright",
+    "puppeteer",
+    "inline-css"
+  ],
+  "homepage": "https://github.com/orxvan/wxpub#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orxvan/wxpub.git"
+  },
+  "bugs": {
+    "url": "https://github.com/orxvan/wxpub/issues"
+  },
+  "author": "orxvan",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}

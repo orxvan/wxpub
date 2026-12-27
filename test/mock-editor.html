@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>模拟公众号编辑器</title>
+<style>
+  body { margin:0; font-family:-apple-system,"PingFang SC",sans-serif; background:#f5f5f5; }
+  .bar { padding:12px 20px; background:#fff; border-bottom:1px solid #e5e5e5; display:flex; gap:12px; align-items:center; }
+  .main { padding:20px; }
+  textarea#title { width:60%; font-size:20px; padding:8px; border:1px solid #ddd; border-radius:6px; height:44px; }
+  div.ProseMirror { background:#fff; min-height:420px; margin:16px 0; padding:16px; border:1px solid #ddd; border-radius:6px; outline:none; }
+  input#author, textarea#js_description { padding:8px; border:1px solid #ddd; border-radius:6px; margin:6px 4px; width:260px; }
+  button { padding:8px 18px; border-radius:6px; border:1px solid #ddd; background:#fff; cursor:pointer; }
+  #js_submit button { background:#07c160; color:#fff; border-color:#07c160; }
+</style></head><body>
+<div class="bar">
+  <textarea id="title" placeholder="请输入标题"></textarea>
+  <div id="js_submit"><button>保存为草稿</button></div>
+</div>
+<div class="main">
+  <div class="ProseMirror" contenteditable="true" data-placeholder="从这里开始写正文">从这里开始写正文</div>
+  <div>
+    <input id="author" placeholder="请输入作者">
+    <textarea id="js_description" placeholder="请输入摘要"></textarea>
+  </div>
+</div>
+<script>
+  // 复刻真实编辑器：自己处理 paste 事件（合成事件也能进来）
+  const body = document.querySelector('.ProseMirror');
+  body.addEventListener('paste', (e) => {
+    const html = e.clipboardData && e.clipboardData.getData('text/html');
+    if (!html) return;
+    e.preventDefault();
+    body.innerHTML = html;
+  });
+  body.addEventListener('focus', () => { if (body.textContent.trim() === '从这里开始写正文') body.textContent = ''; });
+  document.querySelector('#js_submit button').addEventListener('click', () => {
+    const payload = {
+      title: document.getElementById('title').value,
+      body: body.innerHTML,
+      bodyText: body.innerText,
+      author: document.getElementById('author').value,
+      digest: document.getElementById('js_description').value,
+      images: body.querySelectorAll('img').length,
+    };
+    fetch('/saved', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
+  });
+</script>
+</body></html>

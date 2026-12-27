@@ -1,0 +1,8 @@
+node_modules/
+out/
+*.wechat/
+.DS_Store
+._*
+mp-probe.json
+draft-payload.json
+*.log
